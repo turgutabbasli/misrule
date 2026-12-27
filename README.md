@@ -6,6 +6,8 @@ Most wrong answers in maths are not random. A student who writes 1/2 + 1/3 = 2/5
 
 Misrule finds the rule. It asks a few questions, works out which wrong rule explains the answers, and proves it by sealing a prediction of the student's next answer before they type it. Then it shows why the rule breaks and checks whether it is gone.
 
+Try it: https://turgutabbasli.github.io/misrule/
+
 Track: **AI + Education**. Built for ForgeHacks December 2026.
 
 ## Run it
