@@ -2,6 +2,8 @@
 
 **It predicts your next wrong answer.**
 
+![Misrule opening a sealed prediction that matched the student's wrong answer](screenshot.png)
+
 Most wrong answers in maths are not random. A student who writes 1/2 + 1/3 = 2/5 is following a rule: add the tops, add the bottoms. Marking it wrong does not touch the rule.
 
 Misrule finds the rule. It asks a few questions, works out which wrong rule explains the answers, and proves it by sealing a prediction of the student's next answer before they type it. Then it shows why the rule breaks and checks whether it is gone.
@@ -76,4 +78,4 @@ From the fourth question on, it predicts 80% of wrong answers exactly. Guessing 
 
 ## Credits
 
-Code, text and evaluation were written with Claude (Anthropic) as an AI coding tool during the event. The class in the demo is made up. Fonts: Atkinson Hyperlegible Next and Kalam, from Google Fonts.
+Code, text and evaluation were written with Claude (Anthropic) as an AI coding tool during the event. The class in the demo is made up. Fonts: Atkinson Hyperlegible Next and Kalam, from Google Fonts. The demo video uses an ElevenLabs voice and the track "Evolution" by Aylex (freetouse.com).
