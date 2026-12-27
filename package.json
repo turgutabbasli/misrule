@@ -1,0 +1,2 @@
+{ "name": "misrule", "version": "1.0.0", "private": true, "type": "module",
+  "scripts": { "test": "node --test", "eval": "node evaluate.js", "start": "npx --yes serve ." }, "license": "MIT" }

@@ -1,0 +1,358 @@
+{
+  "studentsPerCell": 400,
+  "slipRates": [
+    0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "topics": {
+    "fractions": {
+      "distinctStudents": 120,
+      "active": {
+        "0": {
+          "accuracyByQuestion": [
+            0.325,
+            0.68,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "nextWrongAnswer": 1,
+          "nextWrongAnswerGuess": 0.241,
+          "wrongAnswersForecast": 662,
+          "questionsUntilStop": 3.76,
+          "accuracyAtStop": 1
+        },
+        "0.05": {
+          "accuracyByQuestion": [
+            0.343,
+            0.635,
+            0.927,
+            0.99,
+            0.995,
+            0.998,
+            0.998,
+            1,
+            1,
+            1
+          ],
+          "nextWrongAnswer": 0.8,
+          "nextWrongAnswerGuess": 0.251,
+          "wrongAnswersForecast": 740,
+          "questionsUntilStop": 4,
+          "accuracyAtStop": 0.998
+        },
+        "0.1": {
+          "accuracyByQuestion": [
+            0.362,
+            0.62,
+            0.868,
+            0.95,
+            0.978,
+            0.975,
+            0.968,
+            0.99,
+            0.988,
+            0.99
+          ],
+          "nextWrongAnswer": 0.635,
+          "nextWrongAnswerGuess": 0.254,
+          "wrongAnswersForecast": 850,
+          "questionsUntilStop": 4.18,
+          "accuracyAtStop": 0.953
+        },
+        "0.2": {
+          "accuracyByQuestion": [
+            0.282,
+            0.487,
+            0.698,
+            0.868,
+            0.922,
+            0.905,
+            0.892,
+            0.93,
+            0.938,
+            0.932
+          ],
+          "nextWrongAnswer": 0.433,
+          "nextWrongAnswerGuess": 0.262,
+          "wrongAnswersForecast": 1161,
+          "questionsUntilStop": 4.55,
+          "accuracyAtStop": 0.873
+        }
+      },
+      "random": {
+        "0": {
+          "accuracyByQuestion": [
+            0.3,
+            0.455,
+            0.6,
+            0.708,
+            0.805,
+            0.858,
+            0.897,
+            0.935,
+            0.958,
+            0.978
+          ],
+          "nextWrongAnswer": 0.851,
+          "nextWrongAnswerGuess": 0.27,
+          "wrongAnswersForecast": 1138,
+          "questionsUntilStop": 6.16,
+          "accuracyAtStop": 0.978
+        },
+        "0.05": {
+          "accuracyByQuestion": [
+            0.285,
+            0.432,
+            0.545,
+            0.688,
+            0.757,
+            0.838,
+            0.895,
+            0.922,
+            0.948,
+            0.958
+          ],
+          "nextWrongAnswer": 0.748,
+          "nextWrongAnswerGuess": 0.271,
+          "wrongAnswersForecast": 1208,
+          "questionsUntilStop": 6.38,
+          "accuracyAtStop": 0.958
+        },
+        "0.1": {
+          "accuracyByQuestion": [
+            0.3,
+            0.417,
+            0.545,
+            0.672,
+            0.75,
+            0.815,
+            0.863,
+            0.902,
+            0.922,
+            0.95
+          ],
+          "nextWrongAnswer": 0.663,
+          "nextWrongAnswerGuess": 0.267,
+          "wrongAnswersForecast": 1319,
+          "questionsUntilStop": 6.43,
+          "accuracyAtStop": 0.927
+        },
+        "0.2": {
+          "accuracyByQuestion": [
+            0.25,
+            0.315,
+            0.388,
+            0.517,
+            0.613,
+            0.672,
+            0.72,
+            0.78,
+            0.82,
+            0.83
+          ],
+          "nextWrongAnswer": 0.464,
+          "nextWrongAnswerGuess": 0.272,
+          "wrongAnswersForecast": 1421,
+          "questionsUntilStop": 6.83,
+          "accuracyAtStop": 0.787
+        }
+      },
+      "unknown": {
+        "flaggedAsUnknown": 0.679,
+        "detail": {
+          "addsub.across": 0.975,
+          "addsub.lcmkeep": 0,
+          "addsub.bigger": 0.325,
+          "addsub.mulbottom": 0.125,
+          "addsub.crossadd": 0.95,
+          "mul.keepdenom": 0.75,
+          "mul.cross": 0.775,
+          "mul.addbottom": 0.775,
+          "div.flipfirst": 0.85,
+          "div.noflip": 0.9,
+          "div.flipboth": 0.875,
+          "div.keepdenom": 0.85
+        }
+      }
+    },
+    "subtraction": {
+      "distinctStudents": 16,
+      "active": {
+        "0": {
+          "accuracyByQuestion": [
+            0.782,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "nextWrongAnswer": 1,
+          "nextWrongAnswerGuess": 0.192,
+          "wrongAnswersForecast": 1811,
+          "questionsUntilStop": 1.6,
+          "accuracyAtStop": 1
+        },
+        "0.05": {
+          "accuracyByQuestion": [
+            0.785,
+            0.963,
+            0.995,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "nextWrongAnswer": 0.933,
+          "nextWrongAnswerGuess": 0.179,
+          "wrongAnswersForecast": 1911,
+          "questionsUntilStop": 1.71,
+          "accuracyAtStop": 0.998
+        },
+        "0.1": {
+          "accuracyByQuestion": [
+            0.682,
+            0.91,
+            0.973,
+            0.99,
+            0.988,
+            0.978,
+            0.998,
+            0.993,
+            0.99,
+            0.99
+          ],
+          "nextWrongAnswer": 0.861,
+          "nextWrongAnswerGuess": 0.179,
+          "wrongAnswersForecast": 1940,
+          "questionsUntilStop": 1.82,
+          "accuracyAtStop": 0.968
+        },
+        "0.2": {
+          "accuracyByQuestion": [
+            0.623,
+            0.802,
+            0.885,
+            0.953,
+            0.953,
+            0.94,
+            0.973,
+            0.958,
+            0.95,
+            0.938
+          ],
+          "nextWrongAnswer": 0.725,
+          "nextWrongAnswerGuess": 0.154,
+          "wrongAnswersForecast": 2069,
+          "questionsUntilStop": 2,
+          "accuracyAtStop": 0.907
+        }
+      },
+      "random": {
+        "0": {
+          "accuracyByQuestion": [
+            0.313,
+            0.405,
+            0.47,
+            0.53,
+            0.58,
+            0.608,
+            0.635,
+            0.66,
+            0.672,
+            0.693
+          ],
+          "nextWrongAnswer": 0.866,
+          "nextWrongAnswerGuess": 0.306,
+          "wrongAnswersForecast": 881,
+          "questionsUntilStop": 7.48,
+          "accuracyAtStop": 0.693
+        },
+        "0.05": {
+          "accuracyByQuestion": [
+            0.32,
+            0.407,
+            0.47,
+            0.52,
+            0.56,
+            0.585,
+            0.615,
+            0.642,
+            0.662,
+            0.685
+          ],
+          "nextWrongAnswer": 0.737,
+          "nextWrongAnswerGuess": 0.293,
+          "wrongAnswersForecast": 935,
+          "questionsUntilStop": 7.96,
+          "accuracyAtStop": 0.688
+        },
+        "0.1": {
+          "accuracyByQuestion": [
+            0.323,
+            0.383,
+            0.47,
+            0.512,
+            0.555,
+            0.598,
+            0.64,
+            0.662,
+            0.675,
+            0.685
+          ],
+          "nextWrongAnswer": 0.632,
+          "nextWrongAnswerGuess": 0.289,
+          "wrongAnswersForecast": 1020,
+          "questionsUntilStop": 7.8,
+          "accuracyAtStop": 0.67
+        },
+        "0.2": {
+          "accuracyByQuestion": [
+            0.235,
+            0.302,
+            0.38,
+            0.455,
+            0.487,
+            0.497,
+            0.54,
+            0.565,
+            0.6,
+            0.6
+          ],
+          "nextWrongAnswer": 0.468,
+          "nextWrongAnswerGuess": 0.262,
+          "wrongAnswersForecast": 1264,
+          "questionsUntilStop": 7.76,
+          "accuracyAtStop": 0.58
+        }
+      },
+      "unknown": {
+        "flaggedAsUnknown": 0.761,
+        "detail": {
+          "borrow.smaller": 0.875,
+          "borrow.nodec": 1,
+          "borrow.zero": 1,
+          "zero.n": 0.725,
+          "zero.z": 0.625,
+          "across.skip": 0.525,
+          "across.stop9": 0.575
+        }
+      }
+    }
+  }
+}

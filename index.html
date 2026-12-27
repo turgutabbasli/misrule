@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Misrule: it predicts your next wrong answer</title>
+<meta name="description" content="Misrule finds the wrong rule behind a student's maths mistakes, then proves it by predicting the next one.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231f4fd8'/><path d='M8 23V9l8 9 8-9v14' fill='none' stroke='white' stroke-width='3.5' stroke-linejoin='round' stroke-linecap='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&family=Kalam:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#practice">Misrule</a>
+  <nav aria-label="Views">
+    <a href="#practice">Practice</a><a href="#class">Whole class</a><a href="#evidence">How well it works</a>
+  </nav>
+</header>
+
+<main>
+  <section id="view-practice">
+    <div class="lead">
+      <h1>It predicts your next wrong answer.</h1>
+      <p>Most wrong answers in maths come from a rule the student trusts. Misrule works out which rule, seals a prediction to prove it, then shows why the rule breaks.</p>
+    </div>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Topic"><button data-topic="fractions" aria-pressed="true">Fractions</button><button data-topic="subtraction" aria-pressed="false">Column subtraction</button></div>
+      <label class="pretend">Or watch a pretend student who <select id="pretend"></select></label>
+      <button id="play" class="btn quiet">Play</button>
+      <button id="restart" class="btn quiet">Start again</button>
+    </div>
+    <div class="desk">
+      <div class="sheet" id="sheet" aria-live="polite"></div>
+      <aside class="mind" aria-label="What the model believes">
+        <h2>What the model believes</h2>
+        <p id="why" class="note"></p>
+        <div id="beliefs"></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="view-class" hidden>
+    <div class="lead">
+      <h1>One worksheet, sorted by cause.</h1>
+      <p>Paste answers from a worksheet. Misrule groups students by the rule they are using, so you know what to teach again and to whom.</p>
+    </div>
+    <label for="csv" class="lab">Answers, one student per line. The first line holds the questions.</label>
+    <textarea id="csv" spellcheck="false" rows="9"></textarea>
+    <div class="controls"><button id="analyse" class="btn">Sort the class</button><button id="sample" class="btn quiet">Load the made-up class</button><span id="csvmsg" class="note" role="status"></span></div>
+    <div id="classout"></div>
+  </section>
+
+  <section id="view-evidence" hidden>
+    <div class="lead"><h1>How well it works</h1><p>Tested on simulated students, 400 per setting. It has not been tested with real students yet.</p></div>
+    <div id="evidence"></div>
+  </section>
+</main>
+<footer>Everything runs in this page. No answers leave your device.</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
